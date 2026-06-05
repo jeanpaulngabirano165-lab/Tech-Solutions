@@ -1,0 +1,254 @@
+@media (max-width: 768px) {
+
+    /* header */
+    .container {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .logo img {
+        width: 180px;
+        margin-bottom: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* hero */
+    .hero {
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin-top: 200px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+
+    .slider {
+        height: 250px;
+    }
+
+    .about-home .container {
+        flex-direction: column;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    /* =====================
+   SERVICES RESPONSIVE
+===================== */
+    .services-content {
+
+        flex-direction: column;
+    }
+
+    .services-text {
+
+        text-align: center;
+    }
+
+    .services-grid {
+
+        width: 100%;
+
+        grid-template-columns: 1fr;
+    }
+
+    /* =====================
+   FOOTER RESPONSIVE
+===================== */
+    .footer-container {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .social-icons {
+
+        justify-content: center;
+    }
+
+    /* =====================
+   HISTOIRE RESPONSIVE
+===================== */
+    .history .container {
+
+        flex-direction: column;
+    }
+
+    .banner-content {
+        margin-top: 200px;
+    }
+
+    .history-text {
+
+        text-align: center;
+    }
+
+    /* =====================
+   MISSION VISION RESPONSIVE
+===================== */
+    .mission-vision .container {
+
+        grid-template-columns: 1fr;
+    }
+
+    /* =====================
+   TEAM RESPONSIVE
+===================== */
+    .team-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    /* =====================
+   SERVICES PAGE
+===================== */
+    .services-page-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        text-align: center;
+    }
+
+    .section-title p {
+        text-align: center;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+    /* =====================
+   STATS RESPONSIVE
+===================== */
+    .stats-grid {
+
+        flex-direction: column;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title p {
+        margin-bottom: 25px;
+    }
+
+    /* =====================
+   CONTACT RESPONSIVE
+===================== */
+    /* Bannière */
+
+    .banner-content h1 {
+
+        font-size: 35px;
+    }
+
+    .banner-content p {
+
+        font-size: 16px;
+    }
+
+    /* Informations de contact */
+
+    .contact-info .container {
+
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+
+        padding: 30px;
+    }
+
+    /* Formulaire */
+
+    form {
+
+        width: 100%;
+    }
+
+    form input,
+    form textarea {
+
+        font-size: 16px;
+    }
+
+    .btn {
+
+        width: 100%;
+    }
+
+    /* Tableau horaires */
+
+    .hours table {
+
+        font-size: 14px;
+    }
+
+    .hours th,
+    .hours td {
+
+        padding: 10px;
+    }
+
+    /* Réseaux sociaux */
+
+    .social-section .social-icons {
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .social-section .social-icons a {
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 20px;
+    }
+
+    /* aproros */
+    .page-banner {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .banner-text {
+
+        padding-right: 0;
+
+        margin-bottom: 30px;
+
+        margin-top: 170px;
+    }
+
+    .banner-image {
+
+        text-align: center;
+    }
+
+
+}
